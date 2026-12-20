@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===================== -->
+    <!-- Brand & Accent Colors -->
+    <!-- ===================== -->
+    <!-- Slightly brighter blue so it pops nicely on dark background -->
+    <color name="primary_blue">#3B82F6</color>
+
+    <!-- Deeper blue for pressed states in dark mode -->
+    <color name="primary_blue_dark">#2563EB</color>
+
+    <!-- Soft dark-blue glow behind the logo icon -->
+    <color name="primary_blue_soft">#1E293B</color>
+
+    <!-- Bright cyan-blue laser line for clear visibility in dark mode -->
+    <color name="scan_laser">#60A5FA</color>
+
+    <!-- Transparent edge color for laser glow gradient in dark mode (0% alpha) -->
+    <color name="scan_laser_transparent">#0060A5FA</color>
+
+    <!-- =========================== -->
+    <!-- Background & Surface Colors -->
+    <!-- =========================== -->
+    <!-- Deep slate-navy main background (easier on eyes than pure black) -->
+    <color name="bg_primary">#0F172A</color>
+
+    <!-- Subtle indigo-slate gradient end color for depth -->
+    <color name="bg_gradient_end">#1E1B4B</color>
+
+    <!-- Elevated dark surface for cards, sheets & document icon body -->
+    <color name="surface_white">#1E293B</color>
+
+    <!-- =========== -->
+    <!-- Text Colors -->
+    <!-- =========== -->
+    <!-- Crisp off-white heading text: "DocScanner" title -->
+    <color name="text_primary">#F8FAFC</color>
+
+    <!-- Soft light-gray secondary text: tagline -->
+    <color name="text_secondary">#CBD5E1</color>
+
+    <!-- Muted slate text: bottom badge -->
+    <color name="text_muted">#64748B</color>
+
+    <!-- ====================== -->
+    <!-- Divider & Track Colors -->
+    <!-- ====================== -->
+    <!-- Unfilled track behind the thin progress bar -->
+    <color name="progress_track">#334155</color>
+
+    <!-- Subtle outline for document icon in dark mode -->
+    <color name="border_subtle">#475569</color>
+</resources>

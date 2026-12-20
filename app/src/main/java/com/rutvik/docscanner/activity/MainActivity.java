@@ -1,4 +1,4 @@
-package com.rutvik.docscanner;
+package com.rutvik.docscanner.activity;
 
 import android.os.Bundle;
 

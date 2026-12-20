@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="112dp"
+    android:viewportWidth="112"
+    android:viewportHeight="112">
+
+    <!-- 4 Scanner Corner Brackets (brand blue) -->
+    <!-- Top-Left bracket -->
+    <path
+        android:pathData="M14,34 L14,22 Q14,14 22,14 L34,14"
+        android:strokeColor="@color/primary_blue"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Top-Right bracket -->
+    <path
+        android:pathData="M78,14 L90,14 Q98,14 98,22 L98,34"
+        android:strokeColor="@color/primary_blue"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom-Left bracket -->
+    <path
+        android:pathData="M14,78 L14,90 Q14,98 22,98 L34,98"
+        android:strokeColor="@color/primary_blue"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom-Right bracket -->
+    <path
+        android:pathData="M78,98 L90,98 Q98,98 98,90 L98,78"
+        android:strokeColor="@color/primary_blue"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Document Sheet inside the brackets -->
+    <path
+        android:fillColor="@color/surface_white"
+        android:pathData="M34,26 L66,26 L78,38 L78,82 Q78,86 74,86 L34,86 Q30,86 30,82 L30,30 Q30,26 34,26 Z"
+        android:strokeColor="@color/border_subtle"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+
+    <!-- Folded top-right corner of the document -->
+    <path
+        android:fillColor="@color/primary_blue_soft"
+        android:pathData="M66,26 L66,34 Q66,38 70,38 L78,38 Z"
+        android:strokeColor="@color/border_subtle"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+
+    <!-- Document text lines -->
+    <path
+        android:pathData="M40,48 L68,48"
+        android:strokeColor="@color/border_subtle"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M40,59 L68,59"
+        android:strokeColor="@color/border_subtle"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M40,70 L56,70"
+        android:strokeColor="@color/border_subtle"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+</vector>

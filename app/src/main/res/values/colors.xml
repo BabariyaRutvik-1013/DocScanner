@@ -2,4 +2,49 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- brand accent color -->
+    <!-- Main brand color: logo brackets, progress bar, main buttons -->
+    <color name="primary_blue">#2563EB</color>
+
+    <!-- Slightly darker blue: pressed states & status bar tint -->
+    <color name="primary_blue_dark">#1D4ED8</color>
+
+    <!-- Very soft blue tint: icon background glow / highlight pills -->
+    <color name="primary_blue_soft">#EFF6FF</color>
+
+    <!-- Scanner laser line color on splash & camera overlay -->
+    <color name="scan_laser">#3B82F6</color>
+
+    <!-- Transparent edge color for laser glow gradient (0% alpha) -->
+    <color name="scan_laser_transparent">#003B82F6</color>
+
+    <!-- Background Surface Color -->
+    <!-- Main splash & screen background (clean crisp off-white) -->
+    <color name="bg_primary">#F8FAFC</color>
+
+    <!-- Subtle bottom gradient end color for splash depth -->
+    <color name="bg_gradient_end">#EEF2FF</color>
+
+    <!-- Pure white for cards, sheets & icon document body -->
+    <color name="surface_white">#FFFFFF</color>
+
+    <!-- =========== -->
+    <!-- Text Colors -->
+    <!-- =========== -->
+    <!-- Main heading text: "DocScanner" title -->
+    <color name="text_primary">#0F172A</color>
+
+    <!-- Secondary text: tagline "Scan • Sign • Smart PDF" -->
+    <color name="text_secondary">#475569</color>
+
+    <!-- Muted text: bottom badge "Fast • Offline • Secure" -->
+    <color name="text_muted">#94A3B8</color>
+    <!-- ====================== -->
+    <!-- Divider & Track Colors -->
+    <!-- ====================== -->
+    <!-- Unfilled track background behind the thin progress bar -->
+    <color name="progress_track">#E2E8F0</color>
+
+    <!-- Subtle border color for document icon outline -->
+    <color name="border_subtle">#CBD5E1</color>
 </resources>

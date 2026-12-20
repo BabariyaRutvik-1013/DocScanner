@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:motion="http://schemas.android.com/apk/res-auto">
+
+    <!-- Auto-play transition from start -> end over 1.8 seconds -->
+    <Transition
+        app:constraintSetStart="@+id/start"
+        app:constraintSetEnd="@+id/end"
+        app:duration="1800"
+        app:autoTransition="animateToEnd"
+        >
+
+        <KeyFrameSet>
+
+            <!-- smooth laser sweep starts visible near tops fades out at bottom -->
+            <KeyAttribute
+                motion:motionTarget="@id/viewScanLine"
+                motion:framePosition="0"
+                android:alpha="0"
+                />
+            <KeyAttribute
+                motion:motionTarget="@id/viewScanLine"
+                motion:framePosition="20"
+                android:alpha="1" />
+            <KeyAttribute
+                motion:motionTarget="@id/viewScanLine"
+                motion:framePosition="80"
+                android:alpha="1" />
+            <KeyAttribute
+                motion:motionTarget="@id/viewScanLine"
+                motion:framePosition="100"
+                android:alpha="0" />
+        </KeyFrameSet>
+    </Transition>
+
+
+    <!-- START STATE initial appearance -->
+
+    <ConstraintSet
+        android:id="@+id/start"
+        >
+
+        <Constraint
+            android:id="@+id/ivLogo"
+            android:layout_width="112dp"
+            android:layout_height="112dp"
+            android:alpha="0"
+            android:scaleX="0.82"
+            android:scaleY="0.82"
+            app:layout_constraintBottom_toTopOf="@+id/tvAppName"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed"
+            />
+
+        <Constraint
+            android:id="@id/viewScanLine"
+            android:layout_width="96dp"
+            android:layout_height="4dp"
+            android:alpha="0"
+            motion:layout_constraintEnd_toEndOf="@id/ivLogo"
+            motion:layout_constraintStart_toStartOf="@id/ivLogo"
+            motion:layout_constraintTop_toTopOf="@id/ivLogo" />
+
+        <Constraint
+            android:id="@id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:alpha="0"
+            android:translationY="24dp"
+            motion:layout_constraintBottom_toTopOf="@id/tvTagline"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@id/ivLogo" />
+
+        <Constraint
+            android:id="@id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:alpha="0"
+            android:translationY="18dp"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@id/tvAppName" />
+
+
+
+    </ConstraintSet>
+
+    <!-- END STATE (final resting appearance) -->
+    <ConstraintSet android:id="@+id/end">
+
+        <Constraint
+            android:id="@id/ivLogo"
+            android:layout_width="112dp"
+            android:layout_height="112dp"
+            android:alpha="1"
+            android:scaleX="1"
+            android:scaleY="1"
+            motion:layout_constraintBottom_toTopOf="@id/tvAppName"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintVertical_chainStyle="packed" />
+
+        <Constraint
+            android:id="@id/viewScanLine"
+            android:layout_width="96dp"
+            android:layout_height="4dp"
+            android:alpha="0"
+            motion:layout_constraintBottom_toBottomOf="@id/ivLogo"
+            motion:layout_constraintEnd_toEndOf="@id/ivLogo"
+            motion:layout_constraintStart_toStartOf="@id/ivLogo" />
+
+        <Constraint
+            android:id="@id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:alpha="1"
+            android:translationY="0dp"
+            motion:layout_constraintBottom_toTopOf="@id/tvTagline"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@id/ivLogo" />
+
+        <Constraint
+            android:id="@id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:alpha="1"
+            android:translationY="0dp"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintTop_toBottomOf="@id/tvAppName" />
+    </ConstraintSet>
+</MotionScene>

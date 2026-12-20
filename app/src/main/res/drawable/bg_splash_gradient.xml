@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Linear gradient from top (270°) to bottom -->
+    <!-- Light: crisp off-white -> soft indigo tint -->
+    <!-- Dark: deep slate-navy -> subtle indigo-navy -->
+    <gradient
+        android:angle="270"
+        android:startColor="@color/bg_primary"
+        android:endColor="@color/bg_gradient_end"
+        android:type="linear"
+        />
+
+</shape>
