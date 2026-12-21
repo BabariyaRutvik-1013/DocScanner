@@ -10,7 +10,7 @@
     <color name="primary_blue_dark">#1D4ED8</color>
 
     <!-- Very soft blue tint: icon background glow / highlight pills -->
-    <color name="primary_blue_soft">#EFF6FF</color>
+    <color name="primary_blue_soft">#DBEAFE</color>
 
     <!-- Scanner laser line color on splash & camera overlay -->
     <color name="scan_laser">#3B82F6</color>

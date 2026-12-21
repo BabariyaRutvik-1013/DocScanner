@@ -1,3 +1,25 @@
 <resources>
     <string name="app_name">DocScanner</string>
+
+    <!-- =================== -->
+    <!-- Splash Screen       -->
+    <!-- =================== -->
+    <string name="splash_tagline">Scan • Sign • Smart PDF</string>
+    <string name="splash_badge">FAST • OFFLINE • SECURE</string>
+
+    <!-- =================== -->
+    <!-- Onboarding Screen   -->
+    <!-- =================== -->
+    <string name="onboard_title_1">Scan all your documents\nquickly and easily</string>
+    <string name="onboard_desc_1">Auto edge detection, crisp PDF export, and smart filters in seconds.</string>
+
+    <string name="onboard_title_2">Edit, sign &amp; customize\nyour scan results</string>
+    <string name="onboard_desc_2">Add digital signatures, blur sensitive info, and watermark PDFs easily.</string>
+
+    <string name="onboard_title_3">Organize &amp; lock your\ndocuments securely</string>
+    <string name="onboard_desc_3">Keep personal IDs and office files safe in your smart offline vault.</string>
+
+    <string name="btn_skip">Skip</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_get_started">Get Started</string>
 </resources>

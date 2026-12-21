@@ -3,24 +3,33 @@ package com.rutvik.docscanner.activity;
 import android.content.Intent;
 import android.os.Bundle;
 
+import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.motion.widget.MotionLayout;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.rutvik.docscanner.R;
 import com.rutvik.docscanner.databinding.ActivitySplashBinding;
+import com.rutvik.docscanner.utils.PrefsManager;
 
+import javax.inject.Inject;
+
+import dagger.hilt.android.AndroidEntryPoint;
+
+@AndroidEntryPoint
 public class SplashActivity extends AppCompatActivity {
+
+    @Inject
+    PrefsManager prefsManager;
 
     private ActivitySplashBinding binding;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        WindowCompat.enableEdgeToEdge(getWindow());
+        EdgeToEdge.enable(this);
         binding = ActivitySplashBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
 
@@ -46,7 +55,10 @@ public class SplashActivity extends AppCompatActivity {
             @Override
             public void onTransitionCompleted(MotionLayout motionLayout, int currentId) {
                 if (currentId == R.id.end){
-                    startActivity(new Intent(SplashActivity.this, MainActivity.class));
+                    Class<?> nextScreen = prefsManager.isOnBoardingDone()
+                            ? MainActivity.class
+                            : OnBoardingActivity.class;
+                    startActivity(new Intent(SplashActivity.this, nextScreen));
                     finish();
                 }
 
