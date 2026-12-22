@@ -10,13 +10,14 @@
 
     <!-- swippable 3 slide Viewpager 2 -->
     <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
         android:layout_width="0dp"
         android:layout_height="0dp"
+        android:layout_marginBottom="12dp"
         app:layout_constraintBottom_toTopOf="@id/layoutDots"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        android:id="@+id/viewPager"
         />
 
 
@@ -24,7 +25,7 @@
     <LinearLayout
         android:id="@+id/layoutDots"
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_height="12dp"
         android:layout_marginBottom="28dp"
         android:gravity="center"
         android:orientation="horizontal"

@@ -48,7 +48,7 @@ public class OnBoardingActivity extends AppCompatActivity {
         });
 
         setupSlides();
-        setupDots(0);
+        binding.layoutDots.post(() -> setupDots(0));
         setUpListeners();
     }
     private void setupSlides(){
@@ -83,22 +83,26 @@ public class OnBoardingActivity extends AppCompatActivity {
     }
     private void setupDots(int activePosition){
         binding.layoutDots.removeAllViews();
-        int marginPx = (int) ( 4 * getResources().getDisplayMetrics().density);
+        float density = getResources().getDisplayMetrics().density;
+        int marginPx = (int) (4 * density);
+        int heightPx = (int) (7 * density);
+        int activeWidthPx = (int) (24 * density);
+        int inactiveWidthPx = (int) (7 * density);
 
-        for (int i = 0 ; i < items.size(); i++) {
+        for (int i = 0; i < items.size(); i++){
+            boolean isActive = (i == activePosition);
             ImageView dot = new ImageView(this);
-            dot.setImageResource(i == activePosition ? R.drawable.dot_active
-                    : R.drawable.dot_indicator);
+            dot.setImageResource(isActive ? R.drawable.dot_active : R.drawable.dot_indicator);
+
             LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
-                    LinearLayout.LayoutParams.WRAP_CONTENT,
-                    LinearLayout.LayoutParams.WRAP_CONTENT
+                    isActive ? activeWidthPx : inactiveWidthPx,
+                    heightPx
             );
             params.setMargins(marginPx, 0, marginPx, 0);
             dot.setLayoutParams(params);
-
             binding.layoutDots.addView(dot);
-
         }
+        binding.layoutDots.requestLayout();
     }
     private void setUpListeners(){
         binding.viewPager.registerOnPageChangeCallback(new ViewPager2.OnPageChangeCallback() {
